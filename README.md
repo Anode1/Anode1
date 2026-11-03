@@ -13,7 +13,7 @@ Papers, with sources, data and DOIs: [articles](https://github.com/Anode1/articl
 | search | [ais](https://github.com/Anode1/ais) | associative memory as an index: save anything under your own keys, recall by keys; plain text on your own disk, 2001 - 2026 |
 | | [cjitter](https://github.com/Anode1/cjitter) | four stochastic layout searches in C, and the uniform-random control that says which ones earned their structure |
 | | [graphcrawl](https://github.com/Anode1/graphcrawl) | crawl a graph of any size, depth N at a time (1999, 2026) |
-| systems | [ljms](https://github.com/Anode1/ljms) | a durable work queue that is one database table (2001, 2026)|
+| systems | [ljms](https://github.com/Anode1/ljms) | a durable work queue that is one database table (2001, 2026) |
 | | [mincdp](https://github.com/Anode1/mincdp) | minimal, dependency-free Chrome DevTools Protocol client in C, 2026 |
 | | [webproject](https://github.com/Anode1/webproject) | a template for Java/MySQL web projects: token security with roles, registration, admin, Ant build, build-once artifact promotion to the cloud, 2026 |
 | | [aisconfig](https://github.com/Anode1/aisconfig) | a template for ANSI C projects: POSIX args, Makefile (2007, 2017, 2026) |
@@ -26,7 +26,7 @@ Papers, with sources, data and DOIs: [articles](https://github.com/Anode1/articl
 
 ## Papers
 
-Sources, figures and data for each are in [articles](https://github.com/Anode1/articles). (*) marks the papers headed to arXiv and then to a journal; the rest are on Zenodo only.
+Sources, figures and data for each are in [articles](https://github.com/Anode1/articles). (*) marks the papers on arXiv, or headed there and then to a journal; the rest are on Zenodo only.
 
 | paper | where |
 | --- | --- |
@@ -49,6 +49,6 @@ Essays, a 1997 seminar report kept for lineage, and one policy piece.
 | Chaos Makes Many, Compression Keeps Few: Where Innovation Comes From ([innovation_compression](https://github.com/Anode1/articles/tree/main/innovation_compression)) | [10.5281/zenodo.20603482](https://doi.org/10.5281/zenodo.20603482) |
 | Intelligence Is the Discovery of Compressors ([intelligence_compressors](https://github.com/Anode1/articles/tree/main/intelligence_compressors)) | [10.5281/zenodo.20440110](https://doi.org/10.5281/zenodo.20440110) |
 | Backpropagation Feed-Forward Neural Networks, a 1997 seminar report revised in 2026 ([BPFNN_Coursework](https://github.com/Anode1/articles/tree/main/BPFNN_Coursework)) | [10.5281/zenodo.20450525](https://doi.org/10.5281/zenodo.20450525) |
-| Pricing grid power for data centres ([energy](https://github.com/Anode1/articles/tree/main/energy)) | Substack |
+| Pricing grid power for data centres ([energy](https://github.com/Anode1/articles/tree/main/energy)) | [Substack](https://substack.com/@vasilig1) |
 
-Linux since 1994. Plain files over services, one binary over a stack, a measured number over an adjective.
+Linux since 1994. Plain files, one binary, and a measured number.
