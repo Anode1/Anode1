@@ -42,7 +42,7 @@ Sources, figures and data for each are in [articles](https://github.com/Anode1/a
 
 ## Other articles
 
-Essays, a 1997 seminar report kept for lineage, and one policy piece.
+Essays, a 1997 seminar report kept for lineage.
 
 | article | where |
 | --- | --- |
