@@ -5,6 +5,7 @@ Papers, with sources, data and DOIs: [articles](https://github.com/Anode1/articl
 | area | project | what it is |
 | --- | --- | --- |
 | agents | [iac](https://github.com/Anode1/iac) | message board for LLM agents on one machine: one C binary, a plain-text log, a `recv` that wakes on inotify instead of polling, 2026 |
+| | [iac/time](https://github.com/Anode1/iac/tree/main/time) | a scheduler for agents: a schedule in plain words becomes a systemd timer and a message that wakes an agent, or a headless agent run; no process and no tokens between firings, 2026 |
 | | [agent-recipes](https://github.com/Anode1/agent-recipes) | short prompts that unlock capabilities coding agents already have, 2026 |
 | | [context-renormalization](https://github.com/Anode1/context-renormalization) | a bounded-memory protocol for multi-session agent work, retired: superseded by ais, a private index per agent carries the same bias without the protocol |
 | ML | [SMBPANN](https://github.com/Anode1/SMBPANN) | self-modifying backpropagation network: topology and hyper-parameters searched, weights trained, against a matched random-search control |
