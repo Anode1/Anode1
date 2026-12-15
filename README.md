@@ -31,7 +31,7 @@ Sources, figures and data for each are in [articles](https://github.com/Anode1/a
 
 | paper | where |
 | --- | --- |
-| (*) When Abstraction Becomes Indirection: Tokens-to-trace, measured on six stacks ([MISRA_C_vs_CPP](https://github.com/Anode1/articles/tree/main/MISRA_C_vs_CPP)) | [10.5281/zenodo.22113993](https://doi.org/10.5281/zenodo.22113993); a shorter version under review at IEEE Software |
+| (*) When Abstraction Becomes Indirection: Tokens-to-trace, measured on six stacks ([MISRA_C_vs_CPP](https://github.com/Anode1/articles/tree/main/MISRA_C_vs_CPP)) | [10.5281/zenodo.22113993](https://doi.org/10.5281/zenodo.22113993) |
 | (*) Layouts Made in Diagram Editors Are Held by Alignment and Flow, Not by Edge Length or Stress ([cjitter](https://github.com/Anode1/articles/tree/main/cjitter)) | [10.5281/zenodo.22313827](https://doi.org/10.5281/zenodo.22313827); targeting GD 2027 |
 | (*) The Imposed and Emergent Pieces of Convolution Under an Energy Budget ([smbpann](https://github.com/Anode1/articles/tree/main/smbpann)) | [10.5281/zenodo.21423177](https://doi.org/10.5281/zenodo.21423177); under review at Genetic Programming and Evolvable Machines, preprint [10.21203/rs.3.rs-10515959/v1](https://doi.org/10.21203/rs.3.rs-10515959/v1) |
 | (*) Waking a Harness-Invoked Agent: A Blocking Receive in a Child Process and the Token Cost of Polling Instead ([iac](https://github.com/Anode1/articles/tree/main/iac)) | [10.5281/zenodo.21206970](https://doi.org/10.5281/zenodo.21206970) |
@@ -47,7 +47,7 @@ Essays, a 1997 seminar report kept for lineage.
 
 | article | where |
 | --- | --- |
-| Chaos Makes Many, Compression Keeps Few: Where Innovation Comes From ([innovation_compression](https://github.com/Anode1/articles/tree/main/innovation_compression)) | [10.5281/zenodo.20603482](https://doi.org/10.5281/zenodo.20603482) |
+| Chaos Makes Many, Compression Keeps Few: Where Innovation Comes From, and the Human Part ([innovation_compression](https://github.com/Anode1/articles/tree/main/innovation_compression)) | [10.5281/zenodo.20603482](https://doi.org/10.5281/zenodo.20603482) |
 | Intelligence Is the Discovery of Compressors ([intelligence_compressors](https://github.com/Anode1/articles/tree/main/intelligence_compressors)) | [10.5281/zenodo.20440110](https://doi.org/10.5281/zenodo.20440110) |
 | Backpropagation Feed-Forward Neural Networks, a 1997 seminar report revised in 2026 ([BPFNN_Coursework](https://github.com/Anode1/articles/tree/main/BPFNN_Coursework)) | [10.5281/zenodo.20450525](https://doi.org/10.5281/zenodo.20450525) |
 | Pricing grid power for data centres ([energy](https://github.com/Anode1/articles/tree/main/energy)) | [Substack](https://substack.com/@vasilig1) |
