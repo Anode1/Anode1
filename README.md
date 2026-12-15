@@ -40,16 +40,14 @@ Sources, figures and data for each are in [articles](https://github.com/Anode1/a
 | (*) Artifact Promotion as a Control Model for Stable Cloud Deployment ([ControlModel](https://github.com/Anode1/articles/tree/main/ControlModel)) | [10.5281/zenodo.20451077](https://doi.org/10.5281/zenodo.20451077) (the control-model note), [10.5281/zenodo.20528903](https://doi.org/10.5281/zenodo.20528903) (the implementation case study, with Enkli Ylli), [arXiv:2609.35891](https://arxiv.org/abs/2609.35891) (cs.SE) |
 | The Atree Format: A Scalable Binary-Path Notation for Ancestral Genealogies ([atree](https://github.com/Anode1/articles/tree/main/atree)) | [10.5281/zenodo.20587715](https://doi.org/10.5281/zenodo.20587715) |
 | Conditional Probability in Diagnostic Testing: One Calculation in Four Notations, Tree, Bayes' Theorem, Contingency Table, and Likelihood Ratios, with the Clinical Risk Measures Read from the Same Table ([ConditionalProbability](https://github.com/Anode1/articles/tree/main/ConditionalProbability)) | [10.5281/zenodo.20449608](https://doi.org/10.5281/zenodo.20449608), [arXiv:2612.17725](https://arxiv.org/abs/2612.17725) (math.GM) |
+| Backpropagation Feed-Forward Neural Networks, a 1997 undergraduate thesis revised in 2026 ([BPFNN_Coursework](https://github.com/Anode1/articles/tree/main/BPFNN_Coursework)) | [10.5281/zenodo.20450525](https://doi.org/10.5281/zenodo.20450525) |
 
-## Other articles
-
-Essays, a 1997 seminar report kept for lineage.
+## Essays
 
 | article | where |
 | --- | --- |
 | Chaos Makes Many, Compression Keeps Few: Where Innovation Comes From, and the Human Part ([innovation_compression](https://github.com/Anode1/articles/tree/main/innovation_compression)) | [10.5281/zenodo.20603482](https://doi.org/10.5281/zenodo.20603482) |
 | Intelligence Is the Discovery of Compressors ([intelligence_compressors](https://github.com/Anode1/articles/tree/main/intelligence_compressors)) | [10.5281/zenodo.20440110](https://doi.org/10.5281/zenodo.20440110) |
-| Backpropagation Feed-Forward Neural Networks, a 1997 seminar report revised in 2026 ([BPFNN_Coursework](https://github.com/Anode1/articles/tree/main/BPFNN_Coursework)) | [10.5281/zenodo.20450525](https://doi.org/10.5281/zenodo.20450525) |
 | Pricing grid power for data centres ([energy](https://github.com/Anode1/articles/tree/main/energy)) | [Substack](https://substack.com/@vasilig1) |
 
 Linux since 1994. Plain files, one binary, and a measured number.
