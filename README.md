@@ -8,12 +8,12 @@ Papers, with sources, data and DOIs: [articles](https://github.com/Anode1/articl
 | | [iac/time](https://github.com/Anode1/iac/tree/main/time) | a scheduler for agents: a schedule in plain words becomes a systemd timer and a message that wakes an agent, or a headless agent run; no process and no tokens between firings, 2026 |
 | | [agent-recipes](https://github.com/Anode1/agent-recipes) | short prompts that unlock capabilities coding agents already have, 2026 |
 | | [context-renormalization](https://github.com/Anode1/context-renormalization) | a bounded-memory protocol for multi-session agent work, retired: superseded by ais, a private index per agent carries the same bias without the protocol |
-| ML | [SMBPANN](https://github.com/Anode1/SMBPANN) | self-modifying backpropagation network: topology and hyper-parameters searched, weights trained, against a matched random-search control |
-| | [bpnn](https://github.com/Anode1/bpnn) | a backpropagation feed-forward network in C99 (1997, 2000, 2015, 2026) |
-| | [linearr](https://github.com/Anode1/linearr) | least squares in C from a CSV whose header names the terms (2007, 2026) |
 | search | [ais](https://github.com/Anode1/ais) | associative memory as an index: save anything under your own keys, recall by keys; plain text on your own disk, 2001 - 2026 |
 | | [cjitter](https://github.com/Anode1/cjitter) | four stochastic layout searches in C, and the uniform-random control that says which ones earned their structure |
 | | [graphcrawl](https://github.com/Anode1/graphcrawl) | crawl a graph of any size, depth N at a time (1999, 2026) |
+| ML | [SMBPANN](https://github.com/Anode1/SMBPANN) | self-modifying backpropagation network: topology and hyper-parameters searched, weights trained, against a matched random-search control |
+| | [bpnn](https://github.com/Anode1/bpnn) | a backpropagation feed-forward network in C99 (1997, 2000, 2015, 2026) |
+| | [linearr](https://github.com/Anode1/linearr) | least squares in C from a CSV whose header names the terms (2007, 2026) |
 | systems | [ljms](https://github.com/Anode1/ljms) | a durable work queue that is one database table (2001, 2026) |
 | | [mincdp](https://github.com/Anode1/mincdp) | minimal, dependency-free Chrome DevTools Protocol client in C, 2026 |
 | | [webproject](https://github.com/Anode1/webproject) | a template for Java/MySQL web projects: token security with roles, registration, admin, Ant build, build-once artifact promotion to the cloud, 2026 |
