@@ -57,3 +57,5 @@ Linux since 1994. Plain files, one binary, and a measured number.
 | article | where |
 | --- | --- |
 | Development of a machine learning-based acuity score prediction model for virtual care settings (Justin N. Hall, Ron Galaev, Marina Gavrilov, Shawn Mondoux, 2023) | BMC Medical Informatics and Decision Making, [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC10548626/), [10.1186/s12911-023-02307-z](https://doi.org/10.1186/s12911-023-02307-z) |
+| Learning Visual Importance for Graphic Designs and Data Visualizations (Zoya Bylinskii, Nam Wook Kim, Peter O'Donovan, Sami Alsheikh, Spandan Madan, Hanspeter Pfister, Fredo Durand, Bryan Russell, Aaron Hertzmann, 2017) | UIST, [arXiv:1708.02660](https://arxiv.org/abs/1708.02660), [10.1145/3126594.3126653](https://doi.org/10.1145/3126594.3126653) |
+| Memorability: An Image-Computable Measure of Information Utility (Zoya Bylinskii, Lore Goetschalckx, Anelise Newman, Aude Oliva, 2022) | Human Perception of Visual Information, Springer, [arXiv:2104.00805](https://arxiv.org/abs/2104.00805), [10.1007/978-3-030-81465-6_8](https://doi.org/10.1007/978-3-030-81465-6_8) |
