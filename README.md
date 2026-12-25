@@ -7,7 +7,7 @@ Papers, with sources, data and DOIs: [articles](https://github.com/Anode1/articl
 | agents | [iac](https://github.com/Anode1/iac) | message board for LLM agents on one machine: one C binary, a plain-text log, a `recv` that wakes on inotify instead of polling, 2026 |
 | | [iac/time](https://github.com/Anode1/iac/tree/main/time) | a scheduler for agents: a schedule in plain words becomes a systemd timer and a message that wakes an agent, or a headless agent run; no process and no tokens between firings, 2026 |
 | | [agent-recipes](https://github.com/Anode1/agent-recipes) | short prompts that unlock capabilities coding agents already have, 2026 |
-| | [context-renormalization](https://github.com/Anode1/context-renormalization) | a bounded-memory protocol for multi-session agent work, retired: superseded by ais, a private index per agent carries the same bias without the protocol |
+| | [context-renormalization](https://github.com/Anode1/articles/tree/main/context_renormalization) | a bounded-memory protocol for multi-session agent work, retired: superseded by ais, a private index per agent carries the same bias without the protocol |
 | search | [ais](https://github.com/Anode1/ais) | associative memory as an index: save anything under your own keys, recall by keys; plain text on your own disk, 2001 - 2026 |
 | | [cjitter](https://github.com/Anode1/cjitter) | four stochastic layout searches in C, and the uniform-random control that says which ones earned their structure |
 | | [graphcrawl](https://github.com/Anode1/graphcrawl) | crawl a graph of any size, depth N at a time (1999, 2026) |
@@ -49,5 +49,11 @@ Sources, figures and data for each are in [articles](https://github.com/Anode1/a
 | Chaos Makes Many, Compression Keeps Few: Where Innovation Comes From, and the Human Part ([innovation_compression](https://github.com/Anode1/articles/tree/main/innovation_compression)) | [10.5281/zenodo.20603482](https://doi.org/10.5281/zenodo.20603482) |
 | Intelligence Is the Discovery of Compressors ([intelligence_compressors](https://github.com/Anode1/articles/tree/main/intelligence_compressors)) | [10.5281/zenodo.20440110](https://doi.org/10.5281/zenodo.20440110) |
 | Pricing grid power for data centres ([energy](https://github.com/Anode1/articles/tree/main/energy)) | [Substack](https://substack.com/@vasilig1) |
+
+## Other articles of interest
+
+| article | where |
+| --- | --- |
+| Development of a machine learning-based acuity score prediction model for virtual care settings (Justin N. Hall, Ron Galaev, Marina Gavrilov, Shawn Mondoux, 2023) | BMC Medical Informatics and Decision Making, [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC10548626/), [10.1186/s12911-023-02307-z](https://doi.org/10.1186/s12911-023-02307-z) |
 
 Linux since 1994. Plain files, one binary, and a measured number.
