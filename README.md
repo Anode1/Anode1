@@ -50,10 +50,10 @@ Sources, figures and data for each are in [articles](https://github.com/Anode1/a
 | Intelligence Is the Discovery of Compressors ([intelligence_compressors](https://github.com/Anode1/articles/tree/main/intelligence_compressors)) | [10.5281/zenodo.20440110](https://doi.org/10.5281/zenodo.20440110) |
 | Pricing grid power for data centres ([energy](https://github.com/Anode1/articles/tree/main/energy)) | [Substack](https://substack.com/@vasilig1) |
 
+Linux since 1994. Plain files, one binary, and a measured number.
+
 ## Other articles of interest
 
 | article | where |
 | --- | --- |
 | Development of a machine learning-based acuity score prediction model for virtual care settings (Justin N. Hall, Ron Galaev, Marina Gavrilov, Shawn Mondoux, 2023) | BMC Medical Informatics and Decision Making, [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC10548626/), [10.1186/s12911-023-02307-z](https://doi.org/10.1186/s12911-023-02307-z) |
-
-Linux since 1994. Plain files, one binary, and a measured number.
